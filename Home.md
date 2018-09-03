@@ -1,0 +1,1 @@
+Hallo, das hier ist mein persönliches JavaScript-Wiki
