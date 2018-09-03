@@ -27,5 +27,6 @@ Um zu prüfen ob ein String Numerisch ist, habe ich bereits eine Methode entwick
             }
           }
         }
+
         return r;
       }`
