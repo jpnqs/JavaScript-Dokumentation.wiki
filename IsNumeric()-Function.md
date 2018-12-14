@@ -1,5 +1,3 @@
-Um zu prüfen ob ein String Numerisch ist, habe ich bereits eine Methode entwickelt.
-
 
 function isNumeric(x) {
 
