@@ -1,7 +1,7 @@
 
-`function isNumeric(x) {
-        var r = true;
-        var a = Array.from(x);
+`function isNumeric(x) {  
+        var r = true;  
+        var a = Array.from(x);  
         for (var i = 0; i < a.length; i++) {
           var s = a[i];
           var z = parseInt(s, 10);
