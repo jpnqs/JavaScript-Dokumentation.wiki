@@ -1,4 +1,5 @@
-`function isNumeric(x) {  
+```js
+function isNumeric(x) {  
         var r = true;  
         var a = Array.from(x);  
         for (var i = 0; i < a.length; i++) {  
@@ -24,4 +25,4 @@
           }  
         }  
         return r;  
-}`  
+}
