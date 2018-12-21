@@ -3,14 +3,14 @@ Input validation that lets you only enter numbers 0-9, dots and comas.
 <br>
 ## Usage:
 
-`HTML File`
+### `HTML File`
 
 ```html
 <input id="input" oninput="onInput(this.id, this.value)">
 ```
 <br>
 
-`JavaScript Function`
+### `JavaScript Function`
 
 ```js
 function onInput(id, input) {
