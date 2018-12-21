@@ -1,12 +1,24 @@
 This takes in a HTML-String with variables and produces a new HTML-String with the correct values for the variables.
 
+- [Features](#features)
+- [Functions](#functions)
+- [Data Format](#data%20format)
+- [Settings](#settings)
+- [Formatters](#formatters)
+- [Code](#code)
+
+<br>
+
 ## Features
 
 - Value Coloring (different colors for negative, neutral and positive numbers)
 - Replacing Booleans
 - Replacing empty values
 
+<br>
+
 ## Functions
+
 
 ### `WRITER.renderHTML(obj)`
 Replaces all given variables in a html-string with the given data and puts the string into the HTML-Element defined by the **targetid**.
@@ -30,6 +42,8 @@ WRITER.renderHTML({
 - **settings**: some settings for the earlier mentioned features - Optional
 - **formatter**: Custom functions to format values specificly - Optional
 
+<br>
+
 ### `WRITER.getHtmlString(template, data, beginning, ending)`
 Returns a HTML String with the replaced variables of the string.
 
@@ -41,6 +55,8 @@ WRITER.getHtmlString(html, data, '{{', '}}');
 - **data**: Single JSON-Object or an Array with JSON-Objects in it with equal propertynames like the variable names in the HTML-Template
 - **beginning**: Characters that mark a beginning of a variable in the string
 - **ending**: Characters that mark the ending of a variable in the string
+
+<br>
 
 ## Data Format
 As mentioned earlier the format for the data that is given to those functions has to be a JSON-Object or an Array of JSON-Objects.
@@ -55,6 +71,8 @@ var dataArray = [
   {name: "Maxime Musterfrau"}
 ]
 ```
+
+<br>
 
 ## Settings
 
@@ -93,6 +111,8 @@ settings: {
 
 The first element of the array is the character for the **true** value and the second for the **false** value.
 
+<br>
+
 ## Formatters
 To format a specific value in a special way, you can add a formatter function. The JSON-Property name needs to be the same as the variable name in the HTML String. Furthermore the function needs to accept a variable and at the end it has to return the final value that should be put into the HTML String.
 
@@ -103,6 +123,8 @@ settings: {
   }
 }
 ```
+
+<br>
 
 # Code
 ```js
