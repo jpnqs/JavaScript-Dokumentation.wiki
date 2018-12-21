@@ -1,3 +1,4 @@
+For directly input-validation see [this documentation](https://github.com/VG-DevMo/JavaScript-Dokumentation/wiki/Numeric-Input-Validation)
 ```js
 function isNumeric(x) {  
         var r = true;  
