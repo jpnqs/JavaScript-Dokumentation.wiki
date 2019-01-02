@@ -5,7 +5,7 @@ This takes in a HTML-String with variables and produces a new HTML-String with t
 - [Data Format](#data%20format)
 - [Settings](#settings)
 - [Formatters](#formatters)
-- [Code](#code)
+- [Code](https://github.com/Sm3xx/JS-Snippets/blob/master/HTML-Renderer.js)
 
 <br>
 
