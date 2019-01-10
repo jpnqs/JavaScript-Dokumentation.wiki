@@ -2,16 +2,6 @@ Create Message Toasts of different types on your html page.
 <br>
 ## Usage:
 
-### `HTML File - Toast Container`
-
-```html
-<div id="toasts"></div>
-```
-You can put the Message Toast Container whereever you want on the Screen simply by adding custom css.
-<br>
-
-### `JavaScript - Create Message Toasts`
-
 ```js
 MsgToast.notify({
     text: "hello world",
