@@ -16,6 +16,7 @@ You can put the Message Toast Container whereever you want on the Screen simply 
 MsgToast.notify({
     text: "hello world",
     type: "success", // optional [success, warning, error]
+    position: "top-right" // [top-right, top-left, bottom-right, bottom-left]
     displayTime: 5000 // optional
 });
 ```
