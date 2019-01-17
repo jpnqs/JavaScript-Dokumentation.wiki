@@ -6,30 +6,21 @@ Input validation that lets you only enter numbers 0-9, dots and comas.
 ### `HTML File`
 
 ```html
-<input id="input" oninput="onInput(this.id, this.value)">
+<input id="input" oninput="numericValidation (this.id, this.value)">
 ```
 <br>
 
 ### `JavaScript Function`
 
 ```js
-function onInput(id, input) {
-    let key = input.slice(input.length-1, input.length);
+numericValidation = (id, value) => {
+    var output = value.match(/[0-9,.]/g).join("");
 
-    if (key.match(/[a-z]/i) && key.length === 1) {
-        input = input.slice(0, input.length-1);
-    } else if (key == "."|| key == ","){
-        let commaFound = 0;
-        for (let i = 0; i < input.length; i++) {
-        if (input.substring(i, i+1) == "," || input.substring(i, i+1) == ".") {
-            commaFound++;
-            if (commaFound > 1) {
-            input = input.slice(0, input.length-1);
-            }
-        }
-        }
+    var matches = output.match(/([0-9]*[.,])?/g);
+    if (matches[0] && matches[1]) {
+        output = matches[0] + matches[1].substring(0, matches[1].length - 1);
     }
 
-    document.getElementById(id).value = input;
+    document.getElementById(id).value = output.replace(/,/g, ".");
 }
 ```
